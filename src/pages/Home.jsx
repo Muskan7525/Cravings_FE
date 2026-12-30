@@ -1,7 +1,11 @@
+import Hero from "../components/Home/Hero";
+
 const Home = () => {
   return (
-    <>Home</>
-  )
-}
+    <>
+      <Hero />
+    </>
+  );
+};
 
-export default Home
+export default Home;
